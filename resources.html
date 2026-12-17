@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Find trusted career research, salary information, training resources, and photo credits." />
+    <meta name="theme-color" content="#f6f7f2" />
+    <title>Career Resources &amp; Sources — Future Job</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Future Job home"><span class="brand-mark" aria-hidden="true">F</span><span>future<span class="brand-light">job</span></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="careers.html">Explore careers</a>
+        <a href="quizzes.html">Find your fit</a>
+        <a href="compare.html">Compare careers</a>
+        <a href="resources.html" aria-current="page">Resources</a>
+      </nav>
+      <a class="header-cta" href="quizzes.html">Take the quiz <span aria-hidden="true">↗</span></a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </header>
+    <main>
+      <section class="page-intro section-wrap">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> KEEP EXPLORING</div>
+        <h1>Trusted resources<br /><span>and sources.</span></h1>
+        <p>Go deeper with career research, check the sources behind this site, and find photo credits.</p>
+      </section>
+      <section class="resource-section section-wrap" aria-labelledby="resource-heading">
+        <div class="resource-intro">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> CAREER EXPLORATION</div>
+          <h2 id="resource-heading">More trusted career resources.</h2>
+        </div>
+        <div class="resource-links">
+          <a class="resource-link" href="https://www.bls.gov/ooh/" target="_blank" rel="noopener noreferrer">
+            <span><strong>Occupational Outlook Handbook</strong><small>Explore job duties, pay, and outlook from the U.S. Bureau of Labor Statistics.</small></span>
+            <span class="resource-arrow" aria-label="Opens in a new tab">↗</span>
+          </a>
+          <a class="resource-link" href="https://www.careeronestop.org/" target="_blank" rel="noopener noreferrer">
+            <span><strong>CareerOneStop</strong><small>Find career assessments, training options, and job-search resources.</small></span>
+            <span class="resource-arrow" aria-label="Opens in a new tab">↗</span>
+          </a>
+        </div>
+      </section>
+      <section class="sources-section section-wrap" aria-labelledby="sources-heading">
+        <div class="sources-heading">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> TRANSPARENCY</div>
+          <h2 id="sources-heading">Sources &amp; credits</h2>
+          <p>Use these references to check details and explore beyond this overview.</p>
+        </div>
+        <ul class="sources-list">
+          <li><span><strong>Salary estimates</strong><small>U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics.</small></span><a href="https://www.bls.gov/oes/" target="_blank" rel="noopener noreferrer">Visit BLS <span aria-hidden="true">↗</span></a></li>
+          <li><span><strong>Career information and training</strong><small>U.S. Bureau of Labor Statistics, Occupational Outlook Handbook.</small></span><a href="https://www.bls.gov/ooh/" target="_blank" rel="noopener noreferrer">Visit BLS <span aria-hidden="true">↗</span></a></li>
+          <li><span><strong>Career exploration resources</strong><small>CareerOneStop, sponsored by the U.S. Department of Labor.</small></span><a href="https://www.careeronestop.org/" target="_blank" rel="noopener noreferrer">Visit CareerOneStop <span aria-hidden="true">↗</span></a></li>
+          <li><span><strong>Career photography</strong><small>Images provided by Unsplash.</small></span><a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Visit Unsplash <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="brand" href="index.html" aria-label="Future Job home"><span class="brand-mark" aria-hidden="true">F</span><span>future<span class="brand-light">job</span></span></a>
+      <span>Big possibilities. Your own pace.</span>
+      <span>© <span id="year"></span> Future Job</span>
+    </footer>
+  </body>
+</html>
