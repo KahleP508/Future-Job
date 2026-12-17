@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Compare career salaries and typical training routes side by side." />
+    <meta name="theme-color" content="#f6f7f2" />
+    <title>Compare Careers — Future Job</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Future Job home"><span class="brand-mark" aria-hidden="true">F</span><span>future<span class="brand-light">job</span></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="careers.html">Explore careers</a>
+        <a href="quizzes.html">Find your fit</a>
+        <a href="compare.html" aria-current="page">Compare careers</a>
+        <a href="resources.html">Resources</a>
+      </nav>
+      <a class="header-cta" href="quizzes.html">Take the quiz <span aria-hidden="true">↗</span></a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </header>
+    <main>
+      <section class="page-intro section-wrap">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> SIDE-BY-SIDE, AT A GLANCE</div>
+        <h1>Compare the<br /><span>possibilities.</span></h1>
+        <p>Use these snapshots to compare typical pay and training routes. There’s more than one way to build a future.</p>
+      </section>
+      <section class="comparison-section section-wrap" id="compare">
+        <div class="comparison-grid">
+          <article class="comparison-card">
+            <div class="comparison-card-heading">
+              <span class="table-icon" aria-hidden="true">↗</span>
+              <div><h3>Salary snapshot</h3><p>Selected careers, ranked by typical U.S. annual pay</p></div>
+            </div>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Salary comparison table, scroll horizontally to view all columns">
+              <table>
+                <caption class="sr-only">Eight selected careers ranked from highest to lowest typical annual salary</caption>
+                <thead><tr><th scope="col">Career</th><th scope="col">Typical pay</th><th scope="col">Common preparation</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Anesthesiologist</th><td>$239,200+</td><td>Professional degree</td></tr>
+                  <tr><th scope="row">Psychiatrist</th><td>$226,880</td><td>Medical degree + residency</td></tr>
+                  <tr><th scope="row">Dentist</th><td>$170,910</td><td>Dental degree</td></tr>
+                  <tr><th scope="row">Marketing manager</th><td>$156,580</td><td>Experience + bachelor’s</td></tr>
+                  <tr><th scope="row">Software developer</th><td>$132,270</td><td>Degree or portfolio</td></tr>
+                  <tr><th scope="row">Data scientist</th><td>$108,020</td><td>Math / data degree</td></tr>
+                  <tr><th scope="row">Financial analyst</th><td>$99,890</td><td>Bachelor’s degree</td></tr>
+                  <tr><th scope="row">Civil engineer</th><td>$99,700</td><td>Engineering degree</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-footnote">Pay estimates are approximate U.S. annual medians and vary by location, experience, and employer.</p>
+          </article>
+          <article class="comparison-card">
+            <div class="comparison-card-heading">
+              <span class="table-icon" aria-hidden="true">⌁</span>
+              <div><h3>Training routes</h3><p>Common ways into different kinds of work</p></div>
+            </div>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Training routes comparison table, scroll horizontally to view all columns">
+              <table>
+                <caption class="sr-only">Examples of career training routes, typical duration, and sample careers</caption>
+                <thead><tr><th scope="col">Route</th><th scope="col">Typical time</th><th scope="col">Example careers</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Apprenticeship</th><td>3–5 years</td><td>Electrician, carpenter</td></tr>
+                  <tr><th scope="row">Certificate / short program</th><td>Months–2 years</td><td>Solar installer, auto tech</td></tr>
+                  <tr><th scope="row">Associate degree</th><td>About 2 years</td><td>Nurse, lab technologist</td></tr>
+                  <tr><th scope="row">Bachelor’s degree</th><td>About 4 years</td><td>Teacher, engineer, scientist</td></tr>
+                  <tr><th scope="row">Portfolio + experience</th><td>Varies</td><td>Designer, web developer</td></tr>
+                  <tr><th scope="row">Professional degree</th><td>8+ years</td><td>Dentist, physician</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-footnote">Timelines are broad examples, not requirements. Licensing and education rules vary by role and location.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="brand" href="index.html" aria-label="Future Job home"><span class="brand-mark" aria-hidden="true">F</span><span>future<span class="brand-light">job</span></span></a>
+      <span>Big possibilities. Your own pace.</span>
+      <span>© <span id="year"></span> Future Job</span>
+    </footer>
+  </body>
+</html>
