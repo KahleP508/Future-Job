@@ -1,0 +1,80 @@
+quizz<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Search and compare career paths, typical pay, skills, and training." />
+    <meta name="theme-color" content="#f6f7f2" />
+    <title>Explore Careers — Future Job</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Future Job home"><span class="brand-mark" aria-hidden="true">F</span><span>future<span class="brand-light">job</span></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="careers.html" aria-current="page">Explore careers</a>
+        <a href="quizzes.html">Find your fit</a>
+        <a href="compare.html">Compare careers</a>
+        <a href="resources.html">Resources</a>
+      </nav>
+      <a class="header-cta" href="quizzes.html">Take the quiz <span aria-hidden="true">↗</span></a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </header>
+    <main>
+      <section class="page-intro section-wrap">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> THE WORLD OF WORK, WIDE OPEN</div>
+        <h1>Explore careers<br /><span>and possibilities.</span></h1>
+        <p>Search careers, compare typical pay and training, and find roles that connect with what you enjoy.</p>
+      </section>
+      <section class="career-section" id="careers">
+        <div class="section-wrap">
+          <div class="career-tools">
+            <label class="search-box">
+              <span aria-hidden="true">⌕</span>
+              <input id="career-search" type="search" placeholder="Search careers, skills, or interests" aria-label="Search careers, skills, or interests" />
+              <kbd>⌘ K</kbd>
+            </label>
+            <label class="select-wrap">
+              <span class="sr-only">Sort careers by</span>
+              <select id="sort-careers">
+                <option value="pay-desc">Highest paying</option>
+                <option value="pay-asc">Lowest paying</option>
+                <option value="name">Name A–Z</option>
+                <option value="education">Shortest training</option>
+              </select>
+              <span aria-hidden="true">⌄</span>
+            </label>
+          </div>
+          <div class="filter-row" id="category-filters" aria-label="Filter careers by field">
+            <button class="filter-chip active" type="button" data-category="All">All careers <span id="career-count"></span></button>
+            <button class="filter-chip" type="button" data-category="Technology">Technology</button>
+            <button class="filter-chip" type="button" data-category="Healthcare">Healthcare</button>
+            <button class="filter-chip" type="button" data-category="Creative">Creative</button>
+            <button class="filter-chip" type="button" data-category="Business">Business</button>
+            <button class="filter-chip" type="button" data-category="Science">Science</button>
+            <button class="filter-chip" type="button" data-category="Skilled trades">Skilled trades</button>
+            <button class="filter-chip" type="button" data-category="Education">Education</button>
+          </div>
+          <div class="career-summary"><span id="results-label">Careers to get you thinking</span><span>Typical U.S. salary · annual <span aria-hidden="true">↘</span></span></div>
+          <div class="career-grid" id="career-grid"></div>
+          <div class="empty-state" id="empty-state" hidden>
+            <span>⌕</span><h3>No careers found just yet.</h3><p>Try a different search or pick another field.</p>
+            <button class="button button-dark" id="clear-search" type="button">Clear filters</button>
+          </div>
+          <p class="salary-note">Salary figures are approximate U.S. annual median estimates, based on public occupational data. Actual pay varies by experience, location, and employer. Training pathways can also differ by state.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="brand" href="index.html" aria-label="Future Job home"><span class="brand-mark" aria-hidden="true">F</span><span>future<span class="brand-light">job</span></span></a>
+      <span>Big possibilities. Your own pace.</span>
+      <span>© <span id="year"></span> Future Job</span>
+    </footer>
+  </body>
+</html>
